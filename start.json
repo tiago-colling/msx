@@ -1,5 +1,5 @@
 {
-  "name": "Mural Digital",
+  "name": "Mural itt Chip",
   "version": "1.0.0",
-  "action": "link:https://tiago-colling.github.io/mural/"
+  "parameter": "content:https://SEU-USUARIO.github.io/msx/content.json"
 }
