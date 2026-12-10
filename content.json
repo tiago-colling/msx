@@ -1,7 +1,7 @@
 {
   "type": "list",
   "headline": "Mural itt Chip",
-  "action": "link:https://SEU-USUARIO.github.io/mural/",
+  "action": "link:https://tiago-colling.github.io/mural/",
   "pages": [
     {
       "items": [
@@ -9,7 +9,7 @@
           "layout": "0,0,6,2",
           "type": "button",
           "label": "Abrir mural",
-          "action": "link:https://SEU-USUARIO.github.io/mural/"
+          "action": "link:https://tiago-colling.github.io/mural/"
         }
       ]
     }
